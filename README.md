@@ -3,7 +3,8 @@
 <p align="center"><b>🔥 Our paper has been accepted to NeurIPS 2026!</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NeurIPS%202026-Paper-grey" alt="NeurIPS 2026 Paper (coming soon)" title="NeurIPS paper link coming soon">
+  <a href="https://neurips.cc/virtual/2026/poster/152069"><img src="https://img.shields.io/badge/NeurIPS%202026-Paper-blueviolet" alt="NeurIPS 2026 Paper"></a>
+  <a href="https://openreview.net/forum?id=Vi8z1QsK4V"><img src="https://img.shields.io/badge/OpenReview-Forum-red" alt="OpenReview Forum"></a>
   <a href="paper/Vision-Correlators.pdf"><img src="https://img.shields.io/badge/Preprint-PDF-blue" alt="Preprint PDF"></a>
   <a href="https://drive.google.com/drive/folders/1bj0eMlW_oFgyt5ZZdlp9-qDJNwYzKWWN"><img src="https://img.shields.io/badge/Weights-Google%20Drive-yellow" alt="Model Weights"></a>
   <a href="mailto:mengqi-lei@163.com"><img src="https://img.shields.io/badge/Contact-Email-green" alt="Contact Email"></a>
@@ -211,7 +212,7 @@ The default scripts use `vic_ti_224_gelu`.
 ## Repository Structure📑
 
 ```text
-ViC_publish/
+vision-correlator/
   train.py                 # ImageNet training and evaluation entry
   train.sh                 # default multi-GPU training script
   test.sh                  # checkpoint evaluation script
@@ -234,9 +235,9 @@ If this project is useful for your research, please cite:
 
 ```bibtex
 @inproceedings{
-  anonymous2026vision,
+  lei2026vision,
   title={Vision Correlators: Correlation-Driven Visual Understanding with Hypergraphs},
-  author={Anonymous},
+  author={Mengqi Lei and Guohuan Xie and Siqi Li and Shihui Ying and Shaoyi Du and Jun-Hai Yong and Nanning Zheng and Yue Gao},
   booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
   year={2026},
   url={https://openreview.net/forum?id=Vi8z1QsK4V}
